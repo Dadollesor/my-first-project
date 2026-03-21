@@ -1,12 +1,23 @@
-word = input("Enter a word: ")
-
-if word == word[::-1]:
-    print("Palindrome")
-else:
-    print("Not palindrome")
+#simple patters
+for i in range (1, 6):
+  print ((str(i) + " ")* i)
+  
+print("\n")
     
-    x = 5
-y = 10
-print(x < 10 and y > 5)   
-print(x < 10 or y < 5)    
-print(not(x < 10))         
+#s# Print sequential numbers in each row
+for i in range(1, 6):        
+    for j in range(1, i + 1): 
+        print(j, end=" ")     
+    print()  
+    
+print("\n")                 
+
+#continuos sequential number 
+count =1
+for i in range (1, 6):
+    for j in range (i):
+        print(count, end=" ")
+        count +=1
+    print()
+    
+print("\n")
