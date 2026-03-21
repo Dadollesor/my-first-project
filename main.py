@@ -7,6 +7,6 @@ else:
     
     x = 5
 y = 10
-print(x < 10 and y > 5)   # True (both true)
-print(x < 10 or y < 5)    # True (one true)
-print(not(x < 10))         # False (negates True)
+print(x < 10 and y > 5)   
+print(x < 10 or y < 5)    
+print(not(x < 10))         
